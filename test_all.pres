@@ -1,0 +1,410 @@
+# test_all.pres — comprehensive feature test for Slidescript / pptx_gen
+# Exercises Sections 1-12 of the grammar.
+
+presentation "All-Feature Test Deck"
+deck widescreen
+deck font "Calibri"
+deck color 1F4E79
+
+let company = Acme Corp
+let accent = E8710A
+
+include "feat_inc.pres"
+
+macro stat_card
+    shape rect as cbox
+        at 110 160
+        size 460 230
+        fill 4472C4
+    text "[b]Metric #$n[/b]" as cval
+        at 130 180
+        size 420 80
+        font_size 44
+        color FFFFFF
+    text "$n-th highlight from the macro body"
+        at 130 270
+        size 420 90
+        font_size 20
+        color D6E4F0
+
+# ================= Slide 1: Cover =================
+slide background 0F2A43
+transition fade
+duration 6
+title "Slidescript [b]Feature[/b] [c=E8710A]Test[/c]" as cover_title
+    at 90 150
+    size 1100 120
+    font_size 54
+    bold
+    color FFFFFF
+text "Exercises every pptx_gen / present capability in one deck." as cover_sub
+    below cover_title 20
+    size 1100 60
+    font_size 24
+    color B0C4DE
+footer "Feature Matrix"
+notes "This deck systematically exercises every Slidescript and pptx_gen feature."
+
+# ================= Slide 2: Text & rich-text =================
+slide
+title "Text & Rich-Text" as h2
+    at 80 40
+    size 1000 60
+    font_size 36
+    color 1F4E79
+text "Regular, [b]bold[/b], [i]italic[/i], [c=C00000]colored[/c] runs" as rich
+    below h2 20
+    size 1120 50
+    font_size 24
+    color 222222
+text "A [f=Georgia]Georgia[/f] font run, and a [b][c=1F4E79]bold+colored[/c][/b] combo" as rich2
+    below rich 10
+    size 1120 50
+    font_size 24
+text "Line one\nLine two\nLine three (escaped line breaks)" as esc_text
+    at 80 260
+    size 620 180
+    font_size 22
+    line_spacing 150
+text "Hyperlink to example.com" as linky
+    at 80 480
+    size 700 50
+    font_size 22
+    link "https://example.com"
+
+# ================= Slide 3: Bullets & numbers =================
+slide
+title "Bullets & Numbers" as h3
+    at 80 40
+    size 1000 60
+    font_size 36
+    color 1F4E79
+bullets as b3
+    at 90 130
+    size 520 460
+    font_size 22
+    bullet_char "◆"
+    bullet_color C0504D
+    level 1
+    item "Custom bullet character and color"
+    item "Level 1 indent applied"
+    item "[b]Bold[/b] markup inside a bullet"
+    item "Fourth bullet item"
+numbers as n3
+    right_of b3 60
+    size 520 460
+    font_size 22
+    item "First numbered step"
+    item "Second numbered step"
+    item "Third numbered step"
+
+# ================= Slide 4: All eight shape kinds =================
+slide
+title "All Eight Shape Kinds" as h4
+    at 80 30
+    size 1000 60
+    font_size 36
+    color 1F4E79
+shape rect as s_rect
+    at 60 120
+    size 190 130
+    fill 4472C4
+    line_color 1F3864
+    line_width 2
+shape roundrect as s_round
+    at 270 120
+    size 190 130
+    fill ED7D31
+    line_color 833C0B
+    line_width 2
+shape ellipse as s_ell
+    at 480 120
+    size 190 130
+    fill A5A5A5
+    line_color 404040
+    line_width 2
+shape triangle as s_tri
+    at 690 120
+    size 190 130
+    fill 70AD47
+    line_color 274E13
+    line_width 2
+shape diamond as s_dia
+    at 900 120
+    size 190 130
+    fill FFC000
+    line_color 7F6000
+    line_width 2
+shape hexagon as s_hex
+    at 60 290
+    size 190 130
+    fill 5B9BD5
+    line_color 1F4E79
+    line_width 2
+shape star as s_star
+    at 270 290
+    size 190 130
+    fill C55A11
+    line_color 7B3A08
+    line_width 2
+shape heart as s_heart
+    at 480 290
+    size 190 130
+    fill FF6B6B
+    line_color 9B1C1C
+    line_width 2
+
+# ================= Slide 5: Advanced fills & rotation =================
+slide
+title "Advanced Fills & Rotation" as h5
+    at 80 30
+    size 1000 60
+    font_size 36
+    color 1F4E79
+shape rect as g1
+    at 60 130
+    size 340 200
+    fill_gradient 4472C4 E8710A
+    line_color 1F3864
+    line_width 2
+text "Two-color gradient fill"
+    at 60 350
+    size 340 40
+    font_size 18
+shape rect as g2
+    at 440 130
+    size 340 200
+    fill 7BA05B
+    fill_alpha 45
+    line_alpha 30
+    line_color 274E13
+    line_width 4
+text "Fill + line transparency"
+    at 440 350
+    size 340 40
+    font_size 18
+shape rect as g3
+    at 820 130
+    size 340 200
+    fill D00000
+    rotate 12
+    line_color 800000
+    line_width 3
+text "Rotated 12°"
+    at 820 350
+    size 340 40
+    font_size 18
+
+# ================= Slide 6: Images =================
+slide
+title "Images" as h6
+    at 80 40
+    size 1000 60
+    font_size 36
+    color 1F4E79
+image sample.svg fallback sample.png as svg_img
+    at 100 140
+    size 330 330
+image sample.png as png_rgb
+    right_of svg_img 60
+    size 330 330
+image sample.png as png_gray
+    right_of png_rgb 60
+    size 330 330
+    grayscale
+
+# ================= Slide 7: Table =================
+slide
+title "Table" as h7
+    at 80 40
+    size 1000 60
+    font_size 36
+    color 1F4E79
+table 5 4 as data_table
+    at 100 140
+    size 1080 440
+    cell 0 0 "Region"
+    cell 0 1 "Q1"
+    cell 0 2 "Q2"
+    cell 0 3 "Q3"
+    cell 1 0 "North"
+    cell 1 1 "120"
+    cell 1 2 "150"
+    cell 1 3 "180"
+    cell 2 0 "South"
+    cell 2 1 "80"
+    cell 2 2 "95"
+    cell 2 3 "110"
+    cell 3 0 "East"
+    cell 3 1 "60"
+    cell 3 2 "85"
+    cell 3 3 "95"
+    cell 4 0 "Total"
+    cell 4 1 "260"
+    cell 4 2 "330"
+    cell 4 3 "385"
+
+# ================= Slide 8: Column chart =================
+slide
+title "Column Chart" as h8
+    at 80 40
+    size 1000 60
+    font_size 36
+    color 1F4E79
+chart column as colchart
+    at 120 150
+    size 1000 460
+    chart_title "Revenue by Quarter"
+    cat "Q1"
+    cat "Q2"
+    cat "Q3"
+    cat "Q4"
+    value 120
+    value 190
+    value 145
+    value 225
+
+# ================= Slide 9: Line chart =================
+slide
+title "Line Chart" as h9
+    at 80 40
+    size 1000 60
+    font_size 36
+    color 1F4E79
+chart line as linechart
+    at 120 150
+    size 1000 460
+    chart_title "Headcount Trend"
+    cat "Jan"
+    cat "Feb"
+    cat "Mar"
+    cat "Apr"
+    value 40
+    value 55
+    value 62
+    value 78
+
+# ================= Slide 10: Alignment & relative placement =================
+slide
+title "Alignment & Relative Placement" as h10
+    at 80 40
+    size 1000 60
+    font_size 36
+    color 1F4E79
+shape rect as anchor
+    at 140 150
+    size 220 130
+    fill 4472C4
+shape rect as below_e
+    below anchor 25
+    size 220 90
+    fill ED7D31
+shape rect as right_e
+    right_of anchor 40
+    size 180 100
+    fill 70AD47
+shape rect as centered
+    size 260 70
+    center_x
+    bottom 50
+    fill 7030A0
+shape rect as rightaligned
+    size 240 70
+    right
+    top 220
+    fill C55A11
+
+# ================= Slides 11-12: repeat + if/else + macro =================
+repeat 2
+    slide background EAF1FA
+    title "Repeat #$n" as rt
+        at 80 40
+        size 1000 60
+        font_size 34
+        color 1F4E79
+    call stat_card
+    if $n == 1
+        text "First iteration branch (if)"
+            at 640 190
+            size 520 150
+            font_size 26
+            color 274E13
+    else
+        text "Else branch for iteration 2"
+            at 640 190
+            size 520 150
+            font_size 26
+            color 833C0B
+
+# ================= Slide 13: wipe, geometry, 0x color, para =================
+slide background FDF3E7
+transition wipe
+duration 4
+title "Wipe Transition, More Geometry & Font" as h13
+    at 80 40
+    size 1000 60
+    font_size 36
+    color 1F4E79
+shape rect as l_box
+    left 110
+    top 170
+    size 340 190
+    fill 0xF4B183
+    line_color 833C0B
+    line_width 2
+text "Placed with left+top; fill uses 0x prefix"
+    below l_box 10
+    size 340 50
+    font_size 18
+    color 833C0B
+shape ellipse as c_box
+    center_x
+    center_y
+    size 320 210
+    fill 0x4472C4
+    line_color 1F3864
+    line_width 2
+text "Centered via center_x+center_y (0x fill)"
+    at 620 430
+    size 420 80
+    font_size 18
+    color 1F3864
+text "Element font property + para lines" as fpar
+    at 520 170
+    size 560 240
+    font "Georgia"
+    font_size 22
+    color 222222
+    para "First plain paragraph via para."
+    para "Second has [b]bold[/b] and [c=C00000]color[/c]."
+    para "Escapes: tab\there, backslash\\, quote\"ok."
+
+# ================= Slides 14-15: nested repeat loops =================
+repeat 2
+    slide background EEE0F5
+    title "Nested Loop Outer #$n" as nh
+        at 80 40
+        size 1000 60
+        font_size 32
+        color 3A2A6F
+    text "Inner loop appends 3 paragraphs to this box:" as ib
+        at 120 150
+        size 940 440
+        font_size 22
+        color 222222
+    repeat 3
+        para "Inner paragraph #$n added by the inner repeat."
+
+# ================= Slide 16: standard deck, warns =================
+deck standard
+slide background 2E75B6
+title "Standard Size Slide" as h16
+    at 60 30
+    size 640 50
+    font_size 32
+    color FFFFFF
+text "This slide uses the standard (4:3) deck size."
+    below h16 20
+    size 640 40
+    font_size 20
+    color D6E4F0

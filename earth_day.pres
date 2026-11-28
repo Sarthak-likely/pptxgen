@@ -1,0 +1,437 @@
+# earth_day.pres — Slidescript deck for Earth Day (April 22)
+# Slide canvas: 960 x 720 px at 96 dpi.
+# Design: layered "soft glow" backgrounds built from off-canvas ellipses,
+# consistent color system, transitions (auto-advance), and footers.
+
+presentation "Earth Day"
+
+# ================================================================ Slide 1: Cover
+slide background 0E2818
+duration 8
+# soft ambient glows
+shape ellipse as glow1
+    at -140 -120
+    size 520 400
+    fill 17402A
+shape ellipse as glow2
+    at 600 430
+    size 520 440
+    fill 14331F
+# globe
+shape ellipse as ocean
+    at 610 70
+    size 300 300
+    fill 1E88E5
+    line_color 0D47A1
+    line_width 3
+shape ellipse as land1
+    at 660 125
+    size 140 115
+    fill 2E7D32
+    line_color 1B5E20
+    line_width 2
+shape ellipse as land2
+    at 725 220
+    size 95 60
+    fill 43A047
+    line_color 1B5E20
+    line_width 2
+# hero text
+title "Happy Earth Day" as t_main
+    at 40 330
+    size 560 150
+    font_size 60
+    bold
+    color FFFFFF
+text "Celebrating our planet — the only home we'll ever have." as t_sub
+    at 40 485
+    size 560 85
+    font_size 24
+    color A5D6A7
+shape roundrect as datepill
+    at 40 580
+    size 210 56
+    fill 43A047
+    line_color 2E7D32
+    line_width 2
+text "APRIL 22" as t_date
+    at 40 590
+    size 210 38
+    font_size 23
+    bold
+    color FFFFFF
+shape rect as strip1
+    at 0 700
+    size 960 20
+    fill 43A047
+shape ellipse as dot1
+    at 20 90
+    size 40 40
+    fill 43A047
+shape ellipse as dot2
+    at 80 120
+    size 24 24
+    fill 66BB6A
+
+# ==================================================== Slide 2: What is it?
+slide background FFFFFF
+duration 9
+shape rect as band2
+    at 0 0
+    size 960 10
+    fill 43A047
+shape ellipse as bg21
+    at 760 -80
+    size 360 280
+    fill DCEFE0
+shape ellipse as bg22
+    at -140 520
+    size 380 300
+    fill E4F2E7
+title "What Is Earth Day?" as h2
+    at 60 60
+    size 840 90
+    font_size 40
+    bold
+    color 1B5E20
+shape rect as accent2
+    at 60 180
+    size 12 300
+    fill 4CAF50
+bullets as b2
+    at 100 180
+    size 780 300
+    font_size 24
+    line_spacing 150
+    item "First celebrated on April 22, 1970."
+    item "Founded to raise awareness about environmental issues that affect us all."
+    item "Now observed by over 1 billion people in 190+ countries."
+    item "A global call to action for climate, conservation, and clean energy."
+shape roundrect as card2
+    at 80 510
+    size 800 120
+    fill E8F5E9
+    line_color A5D6A7
+    line_width 1.5
+text "Did you know? Earth Day is the world's largest civic observance — uniting people across almost every country on Earth." as cardtext2
+    at 110 525
+    size 740 90
+    font_size 21
+    color 1B5E20
+text "EARTH DAY • APRIL 22" as foot2
+    at 60 690
+    size 400 30
+    font_size 13
+    color 90A4AE
+
+# =============================================== Slide 3: Earth in numbers
+slide background EEF5FB
+duration 10
+shape rect as band3
+    at 0 0
+    size 960 10
+    fill 0D47A1
+shape ellipse as bg31
+    at -100 -80
+    size 420 360
+    fill D9E9F6
+shape ellipse as bg32
+    at 760 520
+    size 400 320
+    fill DCEBFA
+title "Earth in Numbers" as h3
+    at 60 60
+    size 840 90
+    font_size 40
+    bold
+    color 0D47A1
+shape roundrect as c1
+    at 60 170
+    size 270 360
+    fill FFFFFF
+    line_color B0BEC5
+    line_width 1.5
+text "7.6B" as n1
+    at 90 210
+    size 210 100
+    font_size 62
+    bold
+    color 43A047
+text "tonnes of CO2 absorbed by forests every year" as l1
+    at 90 315
+    size 210 190
+    font_size 20
+    color 37474F
+    line_spacing 130
+shape roundrect as c2
+    at 345 170
+    size 270 360
+    fill FFFFFF
+    line_color B0BEC5
+    line_width 1.5
+text "50%" as n2
+    at 375 210
+    size 210 100
+    font_size 62
+    bold
+    color 1E88E5
+text "of the world's oxygen is made by our oceans" as l2
+    at 375 315
+    size 210 190
+    font_size 20
+    color 37474F
+    line_spacing 130
+shape roundrect as c3
+    at 630 170
+    size 270 360
+    fill FFFFFF
+    line_color B0BEC5
+    line_width 1.5
+text "1B+" as n3
+    at 660 210
+    size 210 100
+    font_size 62
+    bold
+    color 66BB6A
+text "people take part in Earth Day each year" as l3
+    at 660 315
+    size 210 190
+    font_size 20
+    color 37474F
+    line_spacing 130
+text "Every choice we make today helps shape these numbers tomorrow." as cap3
+    at 60 560
+    size 840 60
+    font_size 21
+    color 455A64
+text "EARTH DAY • APRIL 22" as foot3
+    at 60 690
+    size 400 30
+    font_size 13
+    color 78909C
+
+# ==================================================== Slide 4: What's at stake
+slide background FFFFFF
+duration 12
+shape rect as band4
+    at 0 0
+    size 960 10
+    fill 2E7D32
+shape ellipse as bg41
+    at -120 -90
+    size 400 340
+    fill E4F2E7
+shape ellipse as bg42
+    at 780 500
+    size 380 320
+    fill DCEBFA
+title "What's At Stake" as h4
+    at 60 60
+    size 840 90
+    font_size 40
+    bold
+    color 1B5E20
+shape roundrect as pod1
+    at 60 180
+    size 410 235
+    fill E3F2FD
+    line_color B0BEC5
+    line_width 1.5
+shape ellipse as ic1
+    at 88 212
+    size 72 72
+    fill 0D47A1
+title "Climate" as t1
+    at 178 220
+    size 270 50
+    font_size 26
+    bold
+    color 1B5E20
+text "Extreme weather, rising seas, and record heat demand urgent action." as d1
+    at 90 285
+    size 352 110
+    font_size 18
+    color 37474F
+    line_spacing 128
+shape roundrect as pod2
+    at 490 180
+    size 410 235
+    fill E0F7FA
+    line_color B0BEC5
+    line_width 1.5
+shape ellipse as ic2
+    at 518 212
+    size 72 72
+    fill 1E88E5
+title "Oceans" as t2
+    at 608 220
+    size 270 50
+    font_size 26
+    bold
+    color 0D47A1
+text "Plastic pollution and acidification threaten marine life worldwide." as d2
+    at 520 285
+    size 352 110
+    font_size 18
+    color 37474F
+    line_spacing 128
+shape roundrect as pod3
+    at 60 445
+    size 410 235
+    fill E8F5E9
+    line_color B0BEC5
+    line_width 1.5
+shape ellipse as ic3
+    at 88 477
+    size 72 72
+    fill 43A047
+title "Land & Forests" as t3
+    at 178 485
+    size 270 50
+    font_size 26
+    bold
+    color 1B5E20
+text "Deforestation and soil loss shrink the green lungs of our planet." as d3
+    at 90 550
+    size 352 110
+    font_size 18
+    color 37474F
+    line_spacing 128
+shape roundrect as pod4
+    at 490 445
+    size 410 235
+    fill F1F8E9
+    line_color B0BEC5
+    line_width 1.5
+shape ellipse as ic4
+    at 518 477
+    size 72 72
+    fill 66BB6A
+title "Biodiversity" as t4
+    at 608 485
+    size 270 50
+    font_size 26
+    bold
+    color 2E7D32
+text "Healthy ecosystems depend on the rich variety of living species." as d4
+    at 520 550
+    size 352 110
+    font_size 18
+    color 37474F
+    line_spacing 128
+text "EARTH DAY • APRIL 22" as foot4
+    at 60 690
+    size 400 30
+    font_size 13
+    color 90A4AE
+
+# ===================================================== Slide 5: Take action
+slide background FFFDE7
+duration 10
+shape rect as band5
+    at 0 0
+    size 960 10
+    fill 43A047
+shape ellipse as bg51
+    at 760 -90
+    size 360 300
+    fill FBEBC2
+shape ellipse as bg52
+    at -120 500
+    size 380 300
+    fill EBF5E3
+title "Take Action Today" as h5
+    at 60 60
+    size 840 90
+    font_size 40
+    bold
+    color 33691E
+bullets as b5
+    at 70 175
+    size 700 420
+    font_size 25
+    line_spacing 158
+    item "Plant a tree or start a small garden."
+    item "Reduce, reuse, and recycle every day."
+    item "Save energy and water at home."
+    item "Choose local, sustainable products."
+    item "Talk about it — inspire someone around you."
+shape hexagon as badge
+    right_of b5 30
+    size 150 150
+    fill 66BB6A
+    line_color 2E7D32
+    line_width 3
+shape roundrect as pledge
+    at 70 620
+    size 360 66
+    fill 2E7D32
+    line_color 1B5E20
+    line_width 2
+text "I Pledge to Help" as pledge_t
+    at 70 632
+    size 360 42
+    font_size 26
+    bold
+    color FFFFFF
+text "EARTH DAY • APRIL 22" as foot5
+    at 60 690
+    size 400 30
+    font_size 13
+    color A1887F
+
+# ============================================================= Slide 6: Quote
+slide background 081F12
+duration 10
+# concentric target rings ("our one planet")
+shape ellipse as ring1
+    at 300 40
+    size 360 360
+    fill 122D1C
+    line_color 2E7D32
+    line_width 5
+shape ellipse as ring2
+    at 360 100
+    size 240 240
+    fill 17402A
+    line_color 43A047
+    line_width 4
+shape ellipse as ring3
+    at 420 160
+    size 120 120
+    fill 1B5E20
+    line_color 66BB6A
+    line_width 3
+shape ellipse as core
+    at 475 215
+    size 10 10
+    fill A5D6A7
+title "“The Earth is what we all have in common.”" as q
+    at 60 430
+    size 840 130
+    font_size 44
+    bold
+    color FFFFFF
+    line_spacing 140
+text "— Wendell Berry" as qattr
+    at 60 572
+    size 840 50
+    font_size 24
+    color A5D6A7
+text "Every small act of care adds up." as qsub
+    at 60 632
+    size 840 40
+    font_size 22
+    color C8E6C9
+shape ellipse as mocean
+    at 860 40
+    size 80 80
+    fill 1E88E5
+    line_color 0D47A1
+    line_width 2
+shape ellipse as mland
+    at 870 65
+    size 40 30
+    fill 2E7D32
+    line_color 1B5E20
+    line_width 2

@@ -1,0 +1,9 @@
+# inc.pres — an included snippet (pulled in via `include "inc.pres"`).
+# Uses variables defined in the main file ({company}, {brand}).
+slide
+title "Brought to you by {company}"
+    size 900 150
+    center_x
+    center_y
+    font_size 32
+    color {brand}

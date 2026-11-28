@@ -1,0 +1,127 @@
+# demo.pres — Slidescript Wave-2 demo: tables, notes, rich-text markup,
+# transparency, gradient fills, deck theme defaults, plus earlier features.
+
+presentation "Slidescript"
+deck widescreen
+deck font "Calibri"
+deck color 1F4E79
+
+let company = Acme
+let brand = 1F4E79
+
+include "inc.pres"
+
+macro card
+    shape rect as box
+        at 100 240
+        size 320 180
+        fill_gradient 4F81BD C0504D
+        fill_alpha 85
+        line_color 1F4E79
+        line_width 3
+        rotate 5
+    text "Stock card {company} [b]NEW[/b]"
+        right_of box 50
+        size 320 120
+        font_size 20
+        link "https://example.com"
+
+slide
+background EAF2FB
+transition fade
+duration 5
+title "Hello from {company}" as title
+    at 100 80
+    size 800 120
+    font_size 48
+    color {brand}
+text "A [b]bold[/b], [i]italic[/i], [c=C0504D]colored[/c] line" as text
+    below title 10
+    size 800 60
+    font_size 20
+bullets
+    below text 40
+    size 700 260
+    font_size 18
+    bullet_char "✓"
+    bullet_color C0504D
+    level 1
+    item "checkable [b]point[/b]"
+    para "plain ending line"
+
+repeat 4
+    slide
+    duration 3
+    call card
+    if $n == 2
+        title "Chapter Two"
+            at 100 80
+            size 800 100
+            font_size 36
+            color {brand}
+    else
+        title "Chapter $n"
+            at 100 80
+            size 800 100
+            font_size 36
+            color {brand}
+
+slide
+notes "Remember to discuss the roadmap and cite sources."
+title "Data"
+    size 1000 100
+    center_x
+    top 80
+    font_size 36
+    color 1F4E79
+table 4 3 as t
+    at 120 220
+    size 900 360
+    cell 0 0 "Product"
+    cell 0 1 "Q1"
+    cell 0 2 "Q2"
+    cell 1 0 "Widgets"
+    cell 1 1 "120"
+    cell 1 2 "150"
+    cell 2 0 "Gadgets"
+    cell 2 1 "80"
+    cell 2 2 "95"
+    cell 3 0 "Total"
+    cell 3 1 "200"
+    cell 3 2 "245"
+
+slide
+title "Quarterly Sales"
+    size 1000 100
+    center_x
+    top 80
+    font_size 36
+    color 1F4E79
+chart column as sales
+    at 120 220
+    size 800 420
+    chart_title "Revenue by quarter"
+    cat "Q1"
+    cat "Q2"
+    cat "Q3"
+    cat "Q4"
+    value 120
+    value 150
+    value 140
+    value 180
+
+slide
+title "Images & alignment"
+    size 1000 100
+    center_x
+    top 80
+    font_size 36
+    color 1F4E79
+image sample.svg fallback sample.png as logo
+    at 150 240
+    size 360 360
+image sample.png
+    right_of logo 50
+    size 260 260
+    grayscale
+footer "Bottom footer"

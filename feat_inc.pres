@@ -1,0 +1,15 @@
+# feat_inc.pres — included snippet tested by test_all.pres
+# Demonstrates `include`, variable interpolation across files, and a slide.
+slide background FDF3E7
+title "Included Slide from {company}" as inc_title
+    at 140 200
+    size 1000 140
+    center_x
+    font_size 40
+    color {accent}
+text "This slide was spliced in by the include statement." as inc_body
+    at 140 380
+    size 1000 80
+    center_x
+    font_size 22
+    color 4A2A0A
