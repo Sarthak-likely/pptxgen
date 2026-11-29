@@ -1,0 +1,9 @@
+# generated
+*.o
+present
+docxgen
+xlsxgen
+office
+output.pptx
+output.docx
+output.xlsx
